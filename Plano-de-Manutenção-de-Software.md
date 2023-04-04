@@ -6,7 +6,8 @@
 # Descrição das Atividades
 Aqui irei descrever as atividades realizadas no plano de manutenção!
 # Estrutura Analítica do Projeto (EAP)
-Criar um diagrama com as atividades realizadas no projeto de manutenção.
+## Criar Plano de Manutenção
+A finalidade desta atividade é criar uma estrutura que funcionará como orientação para a elaboração do Plano de Manutenção, um documento que descreverá todas as etapas a serem realizadas no projeto durante a fase de manutenção. O Gerente de Manutenção será responsável pela elaboração desses artefatos, que serão compartilhados com todos os envolvidos de acordo com o que foi estabelecido no Plano de Gerenciamento de Configuração.
 # Avaliação de Manutenção
 # Transição
 # Marcos de Transição
